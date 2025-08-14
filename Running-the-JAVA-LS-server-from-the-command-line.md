@@ -151,6 +151,7 @@ interface JavaConfiguration {
         templates?: TemplatesOption;
         edit?: EditOption;
         telemetry?: EnabledOption;
+        associations?: string[];
 }
 ```
 
