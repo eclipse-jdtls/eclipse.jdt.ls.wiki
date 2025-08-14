@@ -651,6 +651,15 @@ enum ShowAtKind {
 ```
 
 ```typescript
+enum ToStringCodeStyleKind {
+        STRING_CONCATENATION = 'STRING_CONCATENATION',
+        STRING_BUILDER = 'STRING_BUILDER',
+        STRING_BUILDER_CHAINED = 'STRING_BUILDER_CHAINED',
+        STRING_FORMAT = 'STRING_FORMAT',
+}
+```
+
+```typescript
 interface EditOption {
         /**
          * Select the diagnostics strategy for unsaved changes when editing a Java file.
