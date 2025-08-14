@@ -215,7 +215,7 @@ interface CompletionOptions {
          */
         favoriteStaticMembers?: string[];
         filteredTypes?: string[];
-        guessMethodArguments?: boolean;
+        guessMethodArguments?: boolean | CompletionGuessMethodArgumentsMode;
         /** 
          * Defines the sorting order of import statements. 
          * A package or type name prefix (e.g. 'org.eclipse') is a valid entry.
@@ -608,6 +608,14 @@ enum UpdateBuildConfigurationKind {
         disabled = 'disabled',
         interactive = 'interactive',
         automatic = 'automatic'
+}
+```
+
+```typescript
+enum CompletionGuessMethodArgumentsMode {
+        off = 'off',
+        insertParameterNames = 'insertParameterNames',
+        insertBestGuessedArguments = 'insertBestGuessedArguments'
 }
 ```
 
