@@ -152,6 +152,7 @@ interface JavaConfiguration {
         edit?: EditOption;
         telemetry?: EnabledOption;
         associations?: string[];
+        diagnostic?: DiagnosticOption;
 }
 ```
 
@@ -586,6 +587,12 @@ interface ToStringOption {
         listArrayContents?: boolean;
         skipNullValues?: boolean;
         template?: string;
+}
+```
+
+```typescript
+interface DiagnosticOption {
+        filter?: string[];
 }
 ```
 
