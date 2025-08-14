@@ -187,6 +187,7 @@ interface CodeGenerationOption {
         insertionLocation?: InsertionLocationKind;
         toString?: ToStringOption;
         useBlocks?: boolean;
+        addFinalForNewDeclaration?: AddFinalForNewDeclarationKind;
 }
 ```
 
@@ -622,7 +623,15 @@ enum CompletionGuessMethodArgumentsMode {
 ```typescript
 enum InsertionLocationKind {
         lastMember = 'lastMember',
-        beforeCursor = 'beforeCursor',
+        beforeCursor = 'beforeCursor'
+}
+```
+
+```typescript
+enum AddFinalForNewDeclarationKind {
+        all = 'all',
+        variables = 'variables',
+        fields = 'fields'
 }
 ```
 
