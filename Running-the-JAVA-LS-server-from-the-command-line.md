@@ -427,7 +427,7 @@ interface OrganizeImportsOption {
 
 ```typescript
 interface QuickFixOption {
-        showAt: string; line
+        showAt: string;
 }
 ```
 
@@ -604,9 +604,10 @@ enum ImplementationsCodeLensKind {
 
 ```typescript
 enum DefaultMojoExecutionActionKind {
-        all = 'all',
-        types = 'types',
-        methods = 'methods'
+        ignore = 'ignore',
+        execute = 'execute',
+        warn = 'warn',
+        error = 'error'
 }
 ```
 
