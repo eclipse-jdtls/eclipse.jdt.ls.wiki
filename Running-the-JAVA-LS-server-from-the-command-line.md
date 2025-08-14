@@ -193,8 +193,8 @@ interface CodeGenerationOption {
 
 ```typescript
 enum CompletionMatchCaseOption {
-        off = 'OFF',
-        firstletter = 'FIRSTLETTER'
+        off = 'off',
+        firstletter = 'firstletter'
 }
 ```
 
@@ -470,9 +470,9 @@ interface ParameterNamesOption {
 
 ```typescript
 enum ProjectEncodingOption {
-        ignore = 'IGNORE',
-        warning = 'WARNING',
-        setdefault = 'SETDEFAULT'
+        ignore = 'ignore',
+        warning = 'warning',
+        setdefault = 'setdefault'
 }
 ```
 
