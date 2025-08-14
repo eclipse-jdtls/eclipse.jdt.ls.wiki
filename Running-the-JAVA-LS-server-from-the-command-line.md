@@ -433,7 +433,6 @@ interface MavenOption {
         globalSettings?: string;
         notCoveredPluginExecutionSeverity?: string;
         lifecycleMappings?: string;
-        notCoveredPluginExecutionSeverity?: string;
         defaultMojoExecutionAction?: DefaultMojoExecutionActionKind;
 }
 ```
