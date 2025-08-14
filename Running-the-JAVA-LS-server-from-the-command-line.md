@@ -153,6 +153,7 @@ interface JavaConfiguration {
         telemetry?: EnabledOption;
         associations?: string[];
         diagnostic?: DiagnosticOption;
+        compile?: ComplieOption;
 }
 ```
 
@@ -593,6 +594,21 @@ interface ToStringOption {
 ```typescript
 interface DiagnosticOption {
         filter?: string[];
+}
+```
+
+```ComplieOption
+interface DiagnosticOption {
+        nullAnalysis?: NullAnalysisOption;
+}
+```
+
+```ComplieOption
+interface NullAnalysisOption {
+        nonnull?: string[];
+        nullable?: string[];
+        nonnullbydefault?: string[];
+        mode?: string;
 }
 ```
 
