@@ -423,7 +423,7 @@ interface OrganizeImportsOption {
 
 ```typescript
 interface QuickFixOption {
-        showAt: string;
+        showAt: ShowAtKind;
 }
 ```
 
@@ -634,6 +634,12 @@ enum AddFinalForNewDeclarationKind {
         all = 'all',
         variables = 'variables',
         fields = 'fields'
+}
+```
+
+```typescript
+enum ShowAtKind {
+        line = 'line'
 }
 ```
 
