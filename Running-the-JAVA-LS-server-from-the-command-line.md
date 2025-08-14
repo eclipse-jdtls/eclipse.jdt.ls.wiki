@@ -150,6 +150,7 @@ interface JavaConfiguration {
         symbols?: SymbolsOption;
         templates?: TemplatesOption;
         edit?: EditOption;
+        telemetry?: EnabledOption;
 }
 ```
 
