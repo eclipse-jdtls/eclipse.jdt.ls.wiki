@@ -381,13 +381,6 @@ interface ImportOption {
 }
 ```
 
-
-```typescript
-interface ImportsOption {
-
-}
-```
-
 ```typescript
 interface IncompleteClasspath {
         /**
