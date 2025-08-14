@@ -184,7 +184,7 @@ interface CodeActionOption {
 interface CodeGenerationOption {
         generateComments?: boolean;
         hashCodeEquals?: HashCodeOption;
-        insertionLocation?: string;
+        insertionLocation?: InsertionLocationKind;
         toString?: ToStringOption;
         useBlocks?: boolean;
 }
@@ -616,6 +616,13 @@ enum CompletionGuessMethodArgumentsMode {
         off = 'off',
         insertParameterNames = 'insertParameterNames',
         insertBestGuessedArguments = 'insertBestGuessedArguments'
+}
+```
+
+```typescript
+enum InsertionLocationKind {
+        lastMember = 'lastMember',
+        beforeCursor = 'beforeCursor',
 }
 ```
 
