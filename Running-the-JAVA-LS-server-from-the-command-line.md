@@ -78,7 +78,7 @@ interface InitializationOptions {
         /**
          * Java LS configuration settings
          */
-        settings?: JavaConfigurationSettings[];
+        settings?: JavaConfigurationSettings;
 }
 ```
 
